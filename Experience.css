@@ -1,0 +1,118 @@
+body {
+
+  background-color: black;
+  color: white;
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 1rem 2rem;
+  color: black;
+  height: 50px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.li1:hover {
+  text-decoration: underline;
+  color: orangered;
+}
+
+.ex {
+
+  color: green;
+}
+
+#green {
+  margin-top: 50px;
+  text-align: center;
+}
+
+#hello {
+
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+
+.hi {
+
+  align-items: center;
+  background-color: rgb(50, 50, 50);
+  margin: 20px;
+  width: 100%;
+  margin-left: 100px;
+  margin-top: 60px;
+  padding-left: 100px;
+
+
+}
+
+h4 {
+  color: green;
+}
+
+h3 {
+  color: green;
+}
+
+.cog {
+
+  color: green;
+}
+
+.tech {
+  color: white;
+}
+
+#img {
+
+  margin-left: 100px;
+}
+
+
+
+div.hi:hover {
+
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 255, 127, 0.6);
+}
+
+
+
+
+
+img:hover {
+
+  transform: scale(1.2);
+}
+
+.li1:hover {
+
+  text-decoration: underline;
+  color: orangered;
+}

@@ -1,0 +1,199 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 1rem 2rem;
+  color: black;
+  margin-top: 10px;
+  height: 50px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 1rem;
+}
+
+.li1:hover {
+  text-decoration: underline;
+  color: orangered;
+}
+
+/* ===== Main Banner Section ===== */
+#main {
+  background-color: white;
+  display: flex;
+  justify-content: flex-start;
+  height: 380px;
+  width: 100%;
+  margin-top: 40px;
+  position: relative;
+}
+
+#img {
+  position: absolute;
+  height: 700px;
+  width: 600px;
+}
+
+#image {
+  border-radius: 50%;
+  margin-top: 100px;
+  margin-left: 50px;
+  transition: transform 0.3s ease;
+}
+
+#image:hover {
+  transform: scale(1.04);
+}
+
+/* ===== Name & Intro Section ===== */
+#name {
+  margin-left: 140px;
+}
+
+#op {
+  color: green;
+}
+
+#content {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-bottom: 150px;
+}
+
+/* ===== About Section ===== */
+.S {
+  align-items: start;
+margin-right: 80px;
+}
+
+#B {
+  padding-top: 100px;
+    
+}
+
+/* ===== Social Media Icons ===== */
+#link{
+  margin-left: 80px;
+  margin-top: -50px;
+  margin-bottom:20px;
+}
+.images1 {
+  margin-left: 4px;
+  margin-top: 1px;
+  transition: transform 0.3s ease;
+  padding-left: 10px;
+}
+
+.images:hover {
+  transform: scale(1.2);
+}
+
+/* ===== Skills Section ===== */
+.skills {
+ 
+  margin-left: 50px;
+}
+
+.Sk {
+  margin-left: 100px;
+  padding-bottom: 50px;
+  padding-top: 10px;
+  height: 100px;
+  width: 300px;
+  background-color: gray;
+  color: white;
+}
+
+/* ===== Web Projects Section ===== */
+#web, #webs {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  border: 2px solid black;
+  color: black;
+}
+
+.Sks {
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  margin-left: 100px;
+  height: 100px;
+  width: 300px;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  background-color: gray;
+  color: white;
+}
+
+#techs {
+  color: black;
+}
+
+/* ===== Contact Section ===== */
+#Con {
+  display: flex;
+  justify-content: center;
+}
+
+.A {
+  align-content: center;
+  margin: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+#C {
+  width: 450px;
+  height: 100px;
+}
+
+/* ===== Optional Image Hover Glow Effect ===== */
+.img:hover {
+  box-shadow: 
+    0px 0px 10px rgb(69, 9, 9),
+    0px 0px 30px rgb(69, 9, 9),
+    0px 0px 50px rgb(69, 9, 9),
+    0px 0px 70px rgb(69, 9, 9),
+    0px 0px 90px rgb(69, 9, 9),
+    0px 0px 110px rgb(69, 9, 9);
+}
+
+
+
+.degree{
+    margin-left: 200px;
+}
+
+.university{
+       margin-left: 180px;
+}

@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 1rem 2rem;
+  color: black;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin: 0 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 1rem;
+}
+
+.li1:hover {
+
+  text-decoration: underline;
+  color: orangered;
+}
+
+h1{
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+span {
+  color: green;
+}
+
+
+#project{
+display: flex;
+justify-content: center;
+align-content: center;
+
+}
+
+.front{
+background-color:black;
+align-items: center;
+margin: 20px;
+width: 100%;
+}
+#colour{
+ padding-left: 100px;
+ color: green;
+}
+
+
+ 
+#f{
+height: 500px;
+width: 500px;
+ background-color: black;
+ color: blanchedalmond;
+}
+
+#sky{
+
+ height: 500px;
+ width: 500px;
+}
+
+#up{
+ color: green;
+}
+
+span{
+ color: green;
+}
+#projects{
+ text-align: center;
+}
+
+.op img{
+
+    border-radius: 5px;
+    margin-top: 100px;
+  }
+
+  img:hover{
+
+    transform: scale(1.2);
+  }
+
+  #more{
+    color: rgb(120, 120, 248);
+  }
+
+  

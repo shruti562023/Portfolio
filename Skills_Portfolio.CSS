@@ -1,0 +1,494 @@
+body {
+  font-family: Arial, sans-serif;
+
+  color: black;
+  background-color: black;
+
+
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 1rem 2rem;
+  color: black;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin: 0 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 1rem;
+}
+
+
+span {
+
+  color: green;
+}
+
+#skill {
+  text-align: center;
+  color: white;
+    margin-top: 50px;
+}
+
+/*
+.slide-container{
+  min-height: 500px;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+  background-color: aqua;
+}
+
+.card{
+border-radius: 25px;
+width: 400px;
+height: 500px;
+background-color: #fff;
+}
+.card-image{
+  position: relative;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: aqua;
+  padding: 3px;
+}
+
+.card-image .card-img{
+
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border:4px solid  #4070f4;
+}
+
+.image-content,.card-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+padding: 10px 14px;
+
+
+}
+.image-content{
+position: relative;
+row-gap: 5px;
+border-radius: 25px 25px 0 25px;
+padding: 25px 0;
+}
+.name{
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
+
+.description{
+  font-size: 14px;
+  color: #707070;
+  text-align: center;
+}
+
+.button{
+  border: none;
+  font-size: 16px;
+  color: #fff;
+  padding: 8px 16px;
+  background-color: #4070F4;
+  border-radius: 6px;
+  margin: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover{
+  background-color: #265DF2;
+}
+
+.overlay{
+
+  position: absolute;
+  left: 0;
+  top:0;
+  height: 100%;
+  width: 100%;
+  background-color: #4070f4;
+  border-radius: 25px 25px 0 25px;
+}
+
+.overlay::before,.overlay::after{
+  content: '';
+  position: absolute;
+  height: 40px;
+  right: 0;
+  bottom: -40px;
+  width: 40px;
+  background-color: #4070F4;
+
+}
+
+
+.overlay::after{
+
+border-radius: 0 25px 0 0;
+background-color: #fff;
+
+}
+
+
+.slide-container{
+
+  max-width: 1120px;
+  width: 10000px;
+  height: 50px;
+  background-color: black;
+  padding: 40px 0;
+  margin-left: 170px;
+}
+
+.slide-content{
+  margin:0 40px;
+}*/
+
+.btn {
+  height: 30px;
+  width: 120px;
+  margin: 30px;
+  border-radius: 20%;
+
+}
+
+a {
+  text-decoration: none;
+  color: black;
+
+}
+
+.btn:hover {
+  background-color: green;
+
+}
+
+button.btn:hover {
+
+  box-shadow: 0px 0px 10px white,
+    0px 0px 30px white,
+    0px 0px 50px white,
+    0px 0px 70px white,
+    0px 0px 90px white,
+    0px 0px 110px white;
+}
+
+.li1:hover {
+
+  text-decoration: underline;
+  color: orangered;
+}
+
+*/
+
+/*
+  body {
+    font-family: Arial, sans-serif;
+    color: black;
+    background-color: black;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 1rem 2rem;
+    color: black;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 1rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem; 
+}
+
+span {
+    color: green;
+}
+
+#skill {
+    text-align: center;
+    color: white;
+}
+
+.slide-container {
+    max-width: 100%;
+    width: 100%;
+    background-color: black;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.slide-content {
+    width: 100%;
+}
+
+/* 🔁 Updated this to arrange cards in a row 
+
+.card-wrapper {
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens 
+    justify-content: center;
+    gap: 20px; /* space between cards 
+}
+
+.card {
+    border-radius: 25px;
+    width: 300px;
+    height: auto;
+    background-color: #fff;
+    margin: 10px;
+}
+
+.card-image {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: aqua;
+    padding: 3px;
+    margin-top: 20px;
+}
+
+.card-image .card-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #4070f4;
+}
+
+.image-content, .card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 14px;
+}
+
+.image-content {
+    position: relative;
+    row-gap: 5px;
+    border-radius: 25px 25px 0 25px;
+    padding: 25px 0;
+}
+
+.name {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+}
+
+.description {
+    font-size: 14px;
+    color: #707070;
+    text-align: center;
+}
+
+.button {
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 8px 16px;
+    background-color: #4070F4;
+    border-radius: 6px;
+    margin: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: #265DF2;
+}
+
+.overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #4070f4;
+    border-radius: 25px 25px 0 25px;
+}
+
+.overlay::before,
+.overlay::after {
+    content: '';
+    position: absolute;
+    height: 40px;
+    right: 0;
+    bottom: -40px;
+    width: 40px;
+    background-color: #4070F4;
+}
+
+.overlay::after {
+    border-radius: 0 25px 0 0;
+    background-color: #fff;
+}
+
+.btn {
+    height: 30px;
+    width: 120px;
+    margin: 30px;
+    border-radius: 20%;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.btn:hover {
+    background-color: green;
+}
+
+button.btn:hover {
+    box-shadow: 0px 0px 10px white,
+                0px 0px 30px white,
+                0px 0px 50px white,
+                0px 0px 70px white,
+                0px 0px 90px white,
+                0px 0px 110px white;
+}
+
+.li1:hover {
+    text-decoration: underline;
+    color: orangered;
+}
+'pp;
+
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+.hero {
+  background: url('a4733be4-1d92-4b59-9664-a54707f7aa4d.jpg') no-repeat center center/cover;
+  height: 300px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero .overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.my-story,
+.my-skills {
+  flex: 1;
+}
+
+.my-story h2,
+.my-skills h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.my-story p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.progress {
+  background: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.progress-bar {
+  background: #37cfdc;
+  height: 100%;
+  text-align: right;
+  padding-right: 10px;
+  color: white;
+  font-size: 12px;
+  line-height: 20px;
+  border-radius: 20px 0 0 20px;
+}

@@ -1,0 +1,126 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    
+  }
+  
+  /* Navbar styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 1rem 2rem;
+    color: black;
+  }
+ 
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+  }
+  
+  .nav-links li {
+    margin: 0 1rem;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem; 
+  }
+
+
+  #loop{
+ display: flex;
+     justify-content: center;
+     align-content: center;
+  }
+
+  .A{
+   align-items: center;
+   margin: 20px;
+   width: 100%;
+   background-color: #333;
+
+  }
+
+  #for{
+    width: 600px;
+    margin-left: 50px;
+    padding-left: 20px;
+    background-color: black;
+    margin-top: 100px;
+
+    
+  }
+
+  .input{
+    width: 300px;
+    height: 40px;
+  margin-left: 40px;
+  margin-top: 30px;
+  background-color: black;
+  color: white;
+  }
+
+  #Ab{
+ width: 800px;
+    height: 500px;
+    margin-top: 100px;
+  }
+
+  #mes{
+    height: 100px;
+    width: 650px;
+  
+  }
+
+.mob{
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  span{
+    color: green;
+  }
+div  #Ab:hover{
+  box-shadow: 0px 0px 10px rgb(69, 9, 9),
+  0px 0px 30px  rgb(69, 9, 9),
+  0px 0px 50px  rgb(69, 9, 9),
+  0px 0px 70px  rgb(69, 9, 9),
+  0px 0px 90px  rgb(69, 9, 9),
+  0px 0px 110px  rgb(69, 9, 9);
+}
+
+#btn{
+  height: 40px;
+  width: 100px;
+  background-color: green;
+  margin-top: 30px;
+  margin-left: 320px;
+  border-radius: 20px;
+}
+
+#btn:hover{
+
+  box-shadow: 0px 0px 10px white,
+  0px 0px 30px white,
+  0px 0px 50px white,
+  0px 0px 70px white,
+  0px 0px 90px white,
+  0px 0px 110px white;
+}
+
+.li1:hover{
+
+text-decoration: underline;
+color: orangered;
+}
+
